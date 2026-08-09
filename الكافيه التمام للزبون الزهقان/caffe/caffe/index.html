@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Land — Coffee, Crafted with Soul</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --espresso:#241209;
+    --espresso-2:#34190c;
+    --cream:#f6ecd9;
+    --cream-dim:#e7d9bd;
+    --gold:#c79a56;
+    --gold-bright:#dab876;
+    --copper:#9c5a2e;
+    --line:rgba(199,154,86,0.35);
+  }
+  body{
+    background:var(--cream);
+    color:var(--espresso);
+    font-family:'Jost',sans-serif;
+    font-weight:300;
+  }
+  h1,h2,h3,.font-display{font-family:'Cormorant Garamond',serif;font-weight:500;}
+  .eyebrow{
+    font-family:'Jost',sans-serif;
+    font-size:.75rem;
+    letter-spacing:.35em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  a{text-decoration:none;}
+
+  /* Buttons */
+  .btn-gold{
+    background:var(--gold);border-color:var(--gold);color:var(--espresso);
+    font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;
+    padding:.85rem 2.1rem;border-radius:0;
+  }
+  .btn-gold:hover{background:var(--gold-bright);border-color:var(--gold-bright);color:var(--espresso);}
+  .btn-outline-cream{
+    border:1px solid var(--gold);color:var(--cream);
+    font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;
+    padding:.85rem 2.1rem;border-radius:0;
+  }
+  .btn-outline-cream:hover{background:var(--gold);color:var(--espresso);}
+
+ 
+
+  /* Hero */
+  .hero{
+    min-height:100vh;
+    display:flex;align-items:flex-end;
+    background:
+      linear-gradient(180deg, rgba(20,10,4,.55) 0%, rgba(20,10,4,.35) 40%, rgba(20,10,4,.94) 100%),
+      url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+    padding-bottom:5.5rem;
+  }
+  .hero h1{color:var(--cream);font-size:clamp(48px,7vw,84px);line-height:1.02;}
+  .hero h1 em{font-style:italic;color:var(--gold-bright);}
+  .hero p.sub{color:var(--cream-dim);font-size:1.05rem;line-height:1.75;max-width:420px;}
+
+  /* Section heads */
+  .section-head{max-width:620px;margin:0 auto 3.75rem;text-align:center;}
+  .section-head h2{font-size:2.75rem;}
+  .section-head p{color:#6b5949;line-height:1.8;font-size:.95rem;}
+  .rule-gold{width:56px;height:1px;background:var(--gold);margin:1.1rem auto 0;}
+
+  /* About */
+  .about{padding:7.5rem 0;}
+  .about-media{position:relative;}
+  .about-media img{width:100%;height:520px;object-fit:cover;filter:sepia(15%) contrast(1.02);}
+  .about-media::after{
+    content:"";position:absolute;inset:20px -20px -20px 20px;
+    border:1px solid var(--gold);z-index:-1;
+  }
+  .about-text p{color:#5a4a3b;line-height:1.9;font-size:.97rem;}
+  .stat .num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:var(--copper);line-height:1;}
+  .stat .lbl{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:#8a7965;margin-top:.3rem;}
+
+  /* Blends (dark section) */
+  .blends{background:linear-gradient(180deg,var(--espresso-2),var(--espresso));color:var(--cream);padding:8rem 0;}
+  .blends .section-head p{color:#c8b79c;}
+  .focus-title{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.6rem;}
+  .focus-list{list-style:none;padding:0;margin:0;}
+  .focus-list li{font-family:'Cormorant Garamond',serif;font-size:1.55rem;padding:1rem 0;border-bottom:1px solid var(--line);color:var(--cream-dim);}
+  .focus-list li:first-child{padding-top:0;}
+  .roast{margin-bottom:1.4rem;}
+  .roast:last-child{margin-bottom:0;}
+  .roast-top{display:flex;justify-content:space-between;font-size:.8rem;letter-spacing:.05em;margin-bottom:.5rem;color:var(--cream-dim);}
+  .progress{height:6px;background:rgba(255,255,255,.08);border-radius:0;}
+  .progress-bar{background:linear-gradient(90deg,var(--copper),var(--gold-bright));}
+
+  /* Gallery */
+  .gallery{padding:8rem 0;}
+  .g-item{position:relative;height:260px;overflow:hidden;}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;filter:grayscale(15%);}
+  .g-item:hover img{transform:scale(1.08);}
+  .g-item .overlay{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(36,18,9,.1) 30%, rgba(36,18,9,.85) 100%);
+    display:flex;align-items:flex-end;justify-content:center;padding-bottom:1.6rem;
+  }
+  .g-item .overlay span{color:var(--cream);font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:.4rem;}
+
+  /* Footer */
+  footer{background:var(--espresso);color:var(--cream-dim);padding:5rem 0 1.9rem;}
+  .foot-top{border-bottom:1px solid var(--line);padding-bottom:3.75rem;}
+  .foot-brand img{width:48px;}
+  .foot-brand .name{font-family:'Cormorant Garamond',serif;color:var(--cream);font-size:1.5rem;}
+  footer h4{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem;}
+  footer .foot-link, footer p{display:block;font-size:.87rem;color:var(--cream-dim);line-height:2;}
+  footer .foot-link:hover{color:var(--gold-bright);}
+  .socials a{
+    width:34px;height:34px;border:1px solid var(--line);
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:.8rem;color:var(--cream-dim);margin-left:.5rem;
+  }
+  .socials a:hover{border-color:var(--gold);color:var(--gold-bright);}
+  .foot-bottom{font-size:.75rem;color:#8a7561;padding-top:1.6rem;}
+
+  @media(max-width:767px){
+    .about-media::after{display:none;}
+    .about-media img{height:340px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+ <header>
+    <nav class="navbar navbar-expand-lg navbar-light  fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="image/Adobe Express - file.png" alt="logo" width="60" height="auto">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="service.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+      </ul>
+    
+         </div>
+  </div>
+</nav>
+     </header>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-7">
+        <span class="eyebrow d-block mb-3">A Roastery &amp; Coffeehouse</span>
+        <h1 class="mb-2">Cafe <em>Land</em></h1>
+        <p class="sub my-4">Slow mornings, honest beans, and a cup poured with care. Cafe Land is where the neighbourhood gathers over coffee worth lingering for.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#blends" class="btn btn-gold">View Menu</a>
+          <a href="#contact" class="btn btn-outline-cream">Visit Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Barista pouring latte art">
+        </div>
+      </div>
+      <div class="col-lg-7 about-text">
+        <span class="eyebrow d-block mb-3">Our Story</span>
+        <h2 class="mb-4">Rooted in ritual, brewed with intention.</h2>
+        <p>Cafe Land began as a single roaster and a wooden counter, built on the belief that a good cup of coffee can slow the whole day down. Every bean is sourced from small farms we know by name, roasted in small batches, and pulled fresh throughout the day.</p>
+        <p>Our space is built for staying a while — for the first coffee of the morning meeting or the last conversation of the evening.</p>
+        <div class="row mt-4 gx-5">
+          <div class="col-auto stat">
+            <div class="num">12</div><div class="lbl">Origins Sourced</div>
+          </div>
+          <div class="col-auto stat">
+            <div class="num">6</div><div class="lbl">Signature Roasts</div>
+          </div>
+          <div class="col-auto stat">
+            <div class="num">2026</div><div class="lbl">Est. In Giza</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLENDS / MENU -->
+<section class="blends" id="blends">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow d-block mb-3">On The Menu</span>
+      <h2>Our Blends</h2>
+      <p>Each roast is graded by intensity, so you can find your cup — from a gentle morning pour to an espresso that means business.</p>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="focus-title">House Focus</div>
+        <ul class="focus-list">
+          <li>Single-Origin Espresso</li>
+          <li>Slow Drip Pour-Over</li>
+          <li>Fresh Pastry Program</li>
+          <li>Seasonal Cold Brew</li>
+        </ul>
+      </div>
+      <div class="col-lg-7">
+        <div class="roast">
+          <div class="roast-top"><span>Espresso</span><span>Bold</span></div>
+          <div class="progress"><div class="progress-bar" style="width:92%"></div></div>
+        </div>
+        <div class="roast">
+          <div class="roast-top"><span>Cappuccino</span><span>Balanced</span></div>
+          <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
+        </div>
+        <div class="roast">
+          <div class="roast-top"><span>Caffè Latte</span><span>Smooth</span></div>
+          <div class="progress"><div class="progress-bar" style="width:55%"></div></div>
+        </div>
+        <div class="roast">
+          <div class="roast-top"><span>Mocha</span><span>Rich</span></div>
+          <div class="progress"><div class="progress-bar" style="width:78%"></div></div>
+        </div>
+        <div class="roast">
+          <div class="roast-top"><span>Cold Brew</span><span>Intense</span></div>
+          <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+        </div>
+        <div class="roast">
+          <div class="roast-top"><span>Americano</span><span>Light</span></div>
+          <div class="progress"><div class="progress-bar" style="width:45%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container-fluid px-0">
+    <div class="section-head">
+      <span class="eyebrow d-block mb-3">Inside Cafe Land</span>
+      <h2>Gallery</h2>
+      <p>A look at the counter, the beans, and the corners we've built for you to stay a while.</p>
+    </div>
+    <div class="row g-1 px-1">
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=800&auto=format&fit=crop" alt="Espresso bar"><div class="overlay"><span>Espresso Bar</span></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=800&auto=format&fit=crop" alt="Pastry corner"><div class="overlay"><span>Pastry Corner</span></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=800&auto=format&fit=crop" alt="Cozy seating"><div class="overlay"><span>Cozy Seating</span></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?q=80&w=800&auto=format&fit=crop" alt="Coffee beans"><div class="overlay"><span>House Beans</span></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" alt="Outdoor patio"><div class="overlay"><span>Garden Patio</span></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="g-item"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop" alt="Brunch menu"><div class="overlay"><span>Brunch Menu</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+  <div class="container">
+    <div class="row foot-top gy-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-2 foot-brand mb-3">
+          <img src="image/poto.jpg" alt="Cafe Land logo">
+          <span class="name">Cafe Land</span>
+        </div>
+        <p style="max-width:280px;">Coffee, crafted with soul. Come find your corner and settle in.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h4>Get In Touch</h4>
+        <a class="foot-link" href="mailto:hello@cafeland.com">hello@cafeland.com</a>
+        <a class="foot-link" href="tel:+201000000000">+20 100 000 0000</a>
+        <p>9 Al Haram St, Giza, Egypt</p>
+      </div>
+      <div class="col-6 col-lg-4">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 7am – 9pm</p>
+        <p>Sat – Sun: 8am – 10pm</p>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap foot-bottom">
+      <span>Copyright © 2026 Cafe Land</span>
+      <div class="socials">
+        <a href="#">f</a>
+        <a href="#">in</a>
+        <a href="#">◎</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

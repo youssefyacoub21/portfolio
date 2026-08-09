@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="https://img.freepik.com/premium-vector/corporate-logo-with-geometric-shapes_1072992-359.jpg" type="image/png"> 
+    <title>Properties</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Nav -->
+    <header class="navbar">
+        <div class="logo">Poulls</div>
+        <!-- menu -->
+        <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        </div>
+         <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">about</a>
+            <a href="fav.html">fav</a>
+            <a href="propraties.html">properties</a>
+        </nav>
+        <!-- search -->
+        <div class="nav-actions">
+            <!--Light ,Dark-->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            
+             <a href="contact.html" class="contact-btn"><i class="fa-solid fa-user-group"></i> Contact</a>
+        </div>
+    </header>
+
+<section class="properties">
+  <div class="banner">
+    <div class="banner-content">
+        <h1>Find Your Dream Home</h1>
+        <p>Discover the best properties that match your lifestyle</p>
+        <button>Explore Now</button>
+    </div>
+</div>
+    <h1>Our Properties</h1>
+    <div class="filter-box">
+        <select id="typeFilter">
+            <option value="all">Property Type</option>
+            <option value="House">House</option>
+            <option value="Apartment">Apartment</option>
+            <option value="Villa">Villa</option>
+        </select>
+        <select id="priceFilter">
+            <option value="all">Price Range</option>
+            <option value="low">Less than $100,000</option>
+            <option value="medium">$100,000 - $300,000</option>
+            <option value="high">More than $300,000</option>
+        </select>
+        <select id="bedFilter">
+            <option value="all">Bedrooms</option>
+            <option value="1">1 Bedroom</option>
+            <option value="2">2 Bedrooms</option>
+            <option value="3">3+ Bedrooms</option>
+        </select>
+        <button onclick="filterProperties()">Filter</button>
+    </div>
+
+    <!-- الكروت -->
+    <div class="cards">
+        <div class="card" data-type="Villa" data-price="high" data-bed="4">
+            <div class="image-box">
+                <img src="https://2.bp.blogspot.com/-BJynhgfQjK4/W8x9MO1_mRI/AAAAAAAAElI/hnxvfCAr6koseDw_Al72lCQnaboVMsP9ACLcBGAs/s1600/EL%2BPATIO%2BORO%2B%25282%2529.jpg">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>Luxury Villa</h3>
+                <p>📍 New York, USA</p>
+                <h4>$500,000</h4>
+                <div class="details">
+                    <span>🛏 4 Beds</span>
+                    <span>🛁 3 Baths</span>
+                    <span>📐 2500 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card" data-type="Apartment" data-price="medium" data-bed="2">
+            <div class="image-box">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.JC-ikSWNPyz5kftRsCXZYgHaEH?r=0&w=2000&h=1113&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>Modern Apartment</h3>
+                <p>📍 California, USA</p>
+                <h4>$200,000</h4>
+                <div class="details">
+                    <span>🛏 2 Beds</span>
+                    <span>🛁 2 Baths</span>
+                    <span>📐 1200 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card" data-type="House" data-price="low" data-bed="1">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/736x/8b/af/37/8baf37ff2494ea2e98e1c5a0220e4329.jpg">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>Small Family House</h3>
+                <p>📍 Texas, USA</p>
+                <h4>$80,000</h4>
+                <div class="details">
+                    <span>🛏 1 Bed</span>
+                    <span>🛁 1 Bath</span>
+                    <span>📐 900 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card" data-type="Villa" data-price="high" data-bed="5">
+            <div class="image-box">
+                <img src="https://i.pinimg.com/originals/ca/e4/30/cae43035b3d26c1289bd93147989947f.jpg">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>Dream Villa</h3>
+                <p>📍 Florida, USA</p>
+                <h4>$700,000</h4>
+                <div class="details">
+                    <span>🛏 5 Beds</span>
+                    <span>🛁 4 Baths</span>
+                    <span>📐 3500 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <div class="card" data-type="Apartment" data-price="medium" data-bed="3">
+            <div class="image-box">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.YGKP7ku64J7KOrKK2UatPQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>City Apartment</h3>
+                <p>📍 Chicago, USA</p>
+                <h4>$250,000</h4>
+                <div class="details">
+                    <span>🛏 3 Beds</span>
+                    <span>🛁 2 Baths</span>
+                    <span>📐 1500 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+
+        <!-- كارت جديد 1 للصفحة الرابعة -->
+<div class="card" data-type="Villa" data-price="high" data-bed="4">
+    <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600" alt="Villa">
+        <button class="favorite" onclick="addFavorite(this)">♡</button>
+    </div>
+    <div class="content">
+        <h3>Grand Royal Villa</h3>
+        <p>📍 Los Angeles, USA</p>
+        <h4>$850,000</h4>
+        <div class="details">
+            <span>🛏 4 Beds</span>
+            <span>🛁 4 Baths</span>
+            <span>📐 3200 Sqft</span>
+        </div>
+        <a href="#" class="btn">View Details</a>
+    </div>
+</div>
+
+<!-- كارت جديد 2 للصفحة الرابعة -->
+<div class="card" data-type="Apartment" data-price="medium" data-bed="2">
+    <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600" alt="Apartment">
+        <button class="favorite" onclick="addFavorite(this)">♡</button>
+    </div>
+    <div class="content">
+        <h3>Seaside Apartment</h3>
+        <p>📍 Malibu, USA</p>
+        <h4>$280,000</h4>
+        <div class="details">
+            <span>🛏 2 Beds</span>
+            <span>🛁 2 Baths</span>
+            <span>📐 1300 Sqft</span>
+        </div>
+        <a href="#" class="btn">View Details</a>
+    </div>
+</div>
+
+<!-- كارت جديد 1 للصفحة الرابعة -->
+<div class="card" data-type="Villa" data-price="high" data-bed="4">
+    <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600" alt="Villa">
+        <button class="favorite" onclick="addFavorite(this)">♡</button>
+    </div>
+    <div class="content">
+        <h3>Grand Royal Villa</h3>
+        <p>📍 Los Angeles, USA</p>
+        <h4>$850,000</h4>
+        <div class="details">
+            <span>🛏 4 Beds</span>
+            <span>🛁 4 Baths</span>
+            <span>📐 3200 Sqft</span>
+        </div>
+        <a href="#" class="btn">View Details</a>
+    </div>
+</div>
+
+<!-- كارت جديد 2 للصفحة الرابعة -->
+<div class="card" data-type="Apartment" data-price="medium" data-bed="2">
+    <div class="image-box">
+        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600" alt="Apartment">
+        <button class="favorite" onclick="addFavorite(this)">♡</button>
+    </div>
+    <div class="content">
+        <h3>Seaside Apartment</h3>
+        <p>📍 Malibu, USA</p>
+        <h4>$280,000</h4>
+        <div class="details">
+            <span>🛏 2 Beds</span>
+            <span>🛁 2 Baths</span>
+            <span>📐 1300 Sqft</span>
+        </div>
+        <a href="#" class="btn">View Details</a>
+    </div>
+</div>
+
+        <div class="card" data-type="House" data-price="high" data-bed="3">
+            <div class="image-box">
+                <img src="https://img.stablecog.com/insecure/1920w/aHR0cHM6Ly9iLnN0YWJsZWNvZy5jb20vZWJlYjExNGMtMzk2MS00ZmZmLWFkNDktMzQwYzliY2VjYjFmLmpwZWc.webp">
+                <button class="favorite" onclick="addFavorite(this)">♡</button>
+            </div>
+            <div class="content">
+                <h3>Modern House</h3>
+                <p>📍 Miami, USA</p>
+                <h4>$400,000</h4>
+                <div class="details">
+                    <span>🛏 3 Beds</span>
+                    <span>🛁 2 Baths</span>
+                    <span>📐 1800 Sqft</span>
+                </div>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- أزرار الترقيم -->
+   <!-- أزرار الترقيم المعدلة -->
+<div class="pagination">
+    <button id="firstBtn" class="nav-btn">&laquo;</button>
+    <button id="prevBtn" class="nav-btn">&lt;</button>
+    
+    <button class="page-num active" data-page="1">1</button>
+    <button class="page-num" data-page="2">2</button>
+    <button class="page-num" data-page="3">3</button>
+    <button class="page-num" data-page="4">4</button>
+    
+    <button id="nextBtn" class="nav-btn">&gt;</button>
+    <button id="lastBtn" class="nav-btn">&raquo;</button>
+</div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Page - Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    
+        body {
+            background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600&auto=format&fit=crop&q=80') !important;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        
+
+        .pricing-header {
+        margin: 85px;
+            max-width: 700px;
+            background: rgba(255, 255, 255, 0.393);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        .card-img-top {
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9) !important;
+            backdrop-filter: blur(5px);
+            border: none;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15) !important;
+        }
+        /* Footer */
+   footer{background:#241209;color:#e7d9bd;;padding:5rem 0 1.9rem;}
+  .foot-top{border-bottom:1px solid rgba(199,154,86,0.35);padding-bottom:3.75rem;}
+  .foot-brand img{width:48px;}
+  .foot-brand .name{font-family:'Cormorant Garamond',serif;color:#f6ecd9;font-size:1.5rem;}
+  footer h4{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#c79a56;
+    margin-bottom:1.4rem;}
+  footer .foot-link, footer p{display:block;font-size:.87rem;color:#e7d9bd;line-height:2;}
+  footer .foot-link:hover{color:#c79a56;}
+  .socials a{
+    width:34px;height:34px;border:1px solid rgba(199,154,86,0.35);
+    display:inline-flex;align-items:center;justify-content:center;
+    font-size:.8rem;color:#e7d9bd;margin-left:.5rem;
+  }
+  .socials a:hover{border-color:#c79a56;color:#dab876;}
+  .foot-bottom{font-size:.75rem;color:#8a7561;padding-top:1.6rem;}
+
+    </style>
+</head>
+<body>
+
+     <header>
+    <nav class="navbar navbar-expand-lg navbar-light  fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="image/Adobe Express - file.png" alt="logo" width="60" height="auto">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="service.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+      </ul>
+    
+         </div>
+  </div>
+</nav>
+     </header>
+
+
+
+    <main class="container">
+        <div class="pricing-header px-3 py-3 pt-md-5 pb-md-4 mx-auto text-center mb-5 shadow-sm">
+            <h1 class="display-4 fw-bold text-dark">Pricing Plans</h1>
+            <p class="fs-5 text-secondary">Quickly build an effective pricing table for your potential customers with this Bootstrap example. It's built with default Bootstrap components and utilities with little customization.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 mb-3 text-center g-4 justify-content-center">
+            
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.22 PM.jpeg" class="card-img-top" alt="Espresso">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Free</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$0<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>10 users included</li>
+                            <li>2 GB of storage</li>
+                            <li>Email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-outline-primary mt-auto">Sign up for free</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=500&auto=format&fit=crop&q=60" class="card-img-top" alt="Latte">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Pro</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$15<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>20 users included</li>
+                            <li>10 GB of storage</li>
+                            <li>Priority email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Get started</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.23 PM (1).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$29<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+<div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.23 PM (3).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$25<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.23 PM.jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$22<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500&auto=format&fit=crop&q=60" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$10<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.24 PM (1).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$30<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.24 PM (2).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$23<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.24 PM (3).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$35<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.24 PM.jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$12<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.25 PM (1).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$18<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.26 PM (2).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$16<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.26 PM (3).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$29<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.25 PM (2).jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$14<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100">
+                    <img src="image/WhatsApp Image 2026-07-21 at 8.45.26 PM.jpeg" class="card-img-top" alt="Cappuccino">
+                    <div class="card-header py-3 bg-light">
+                        <h4 class="my-0 fw-bold text-dark">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$33<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>30 users included</li>
+                            <li>15 GB of storage</li>
+                            <li>Phone and email support</li>
+                            <li>Help center access</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto">Contact us</button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col">
+                <div class="card mb-4 rounded-3 h-100 ">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&auto=format&fit=crop&q=60" class="card-img-top" alt="Premium Coffee">
+                    <div class="card-header py-3 text-bg-light ">
+                        <h4 class="my-0 fw-bold text-dark">VIP Gold</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-dark">$49<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-secondary">
+                            <li>Unlimited users</li>
+                            <li>100 GB of storage</li>
+                            <li>24/7 Premium support</li>
+                            <li>Dedicated Account Manager</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-dark mt-auto">Join VIP</button>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+
+        <hr class="my-5 text-white">
+    </main>
+
+<footer id="contact">
+  <div class="container">
+    <div class="row foot-top gy-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-2 foot-brand mb-3">
+          <img src="image/poto.jpg" alt="Cafe Land logo">
+          <span class="name">Cafe Land</span>
+        </div>
+        <p style="max-width:280px;">Coffee, crafted with soul. Come find your corner and settle in.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h4>Get In Touch</h4>
+        <a class="foot-link" href="mailto:hello@cafeland.com">hello@cafeland.com</a>
+        <a class="foot-link" href="tel:+201000000000">+20 100 000 0000</a>
+        <p>9 Al Haram St, Giza, Egypt</p>
+      </div>
+      <div class="col-6 col-lg-4">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 7am – 9pm</p>
+        <p>Sat – Sun: 8am – 10pm</p>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap foot-bottom">
+      <span>Copyright © 2026 Cafe Land</span>
+      <div class="socials">
+        <a href="#">f</a>
+        <a href="#">in</a>
+        <a href="#">◎</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle"></script>
+</body>
+</html>

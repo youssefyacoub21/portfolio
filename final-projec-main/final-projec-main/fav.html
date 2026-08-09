@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="https://img.freepik.com/premium-vector/corporate-logo-with-geometric-shapes_1072992-359.jpg" type="image/png"> 
+  <title>Poulls - My Favorites</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+        <div class="logo">Poulls</div>
+        <!-- menu -->
+        <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">about</a>
+            <a href="fav.html">fav</a>
+            <a href="propraties.html">properties</a>
+        </nav>
+        <!-- search -->
+        <div class="nav-actions">
+            <!--Light ,Dark-->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            
+             <a href="contact.html" class="contact-btn"><i class="fa-solid fa-user-group"></i> Contact</a>
+        </div>
+    </header>
+
+      <section class="banner">
+        <h1>My Favorites</h1>
+        <p>Home &gt; <span>Favorites</span></p>
+      </section>
+
+      <main class="main-content">
+        <div class="content-header">
+          <h2>Saved Properties</h2>
+          <a href="#" class="view-all">View All</a>
+        </div>
+
+        <div id="cards-grid" class="cards-grid"></div>
+
+        <div class="footer-action">
+          <button id="clear-btn" class="btn-clear-all">Clear All Favorites</button>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
